@@ -1,9 +1,9 @@
 # simulation/generator.py
 import random, itertools
 
-# ── Template library ──────────────────────────────────────────
-# Each entry: (distortion_type, severity, template)
-# {X} = subject slot, {V} = verb/situation slot
+# template lib as follows
+# entry: (distortion_type, severity, template)
+# {X} = subject , {V} = verb or situation (slotS) 
 
 TEMPLATES = {
 
