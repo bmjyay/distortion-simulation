@@ -1,4 +1,4 @@
-# Debuzz — Cognitive Distortion Detection Simulation
+# Cognitive Distortion Detection Simulation
 
 A computational simulation for evaluating cognitive distortion classification in spoken dialogue. The system is grouned in Beck's cognitive distortion framework and generates synthetic utterances across distortion categories, classifies them using an LLM pipeline  with linguistic features, and outputs (evaluation) metrics ie accuracy, calibration, latency, and adversarial failure analysis.
 
