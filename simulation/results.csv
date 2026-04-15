@@ -1,0 +1,385 @@
+id,ts,utterance,ground_truth,severity,adversarial_type,predicted,confidence,explanation,adj_density,future_ratio,abs_freq,cue_score,latency_ms,correct
+1,2026-04-14T00:30:35.456001,"I'm a bit worried that the presentation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,10.6,0
+2,2026-04-14T00:30:35.977432,"I'm a bit worried that the conversation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,2.1,0
+3,2026-04-14T00:30:36.491602,"This could potentially cause some problems with my relationship.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,1.0,0
+4,2026-04-14T00:30:37.002183,"I'm a bit worried that my relationship might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+5,2026-04-14T00:30:37.514481,"I'm a bit worried that this decision might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+6,2026-04-14T00:30:38.025095,"I'm a bit worried that the conversation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.4,0
+7,2026-04-14T00:30:38.540688,"This could potentially cause some problems with the exam.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,2.1,0
+8,2026-04-14T00:30:39.067642,"I'm a bit worried that the project might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.9,0
+9,2026-04-14T00:30:39.581620,"I just know the presentation is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+10,2026-04-14T00:30:40.092338,"I just know the exam is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.4,0
+11,2026-04-14T00:30:40.609428,"I just know the job interview is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.077,0.0,0.2,1.9,0
+12,2026-04-14T00:30:41.122811,"If the meeting goes wrong, everything will fall apart.",catastrophizing,moderate,"",none,0.0,"",0.091,0.091,0.182,0.0,0.7,0
+13,2026-04-14T00:30:41.634124,"I just know the project is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+14,2026-04-14T00:30:42.148797,"If the conversation goes wrong, everything will fall apart.",catastrophizing,moderate,"",none,0.0,"",0.091,0.091,0.182,0.0,0.8,0
+15,2026-04-14T00:30:42.664583,"If the presentation goes wrong, everything will fall apart.",catastrophizing,moderate,"",none,0.0,"",0.091,0.091,0.182,0.0,0.5,0
+16,2026-04-14T00:30:43.176556,"I just know this decision is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.4,0
+17,2026-04-14T00:30:43.689211,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.7,0
+18,2026-04-14T00:30:44.203367,"If the conversation fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.062,0.062,0.062,0.0,0.6,0
+19,2026-04-14T00:30:44.716714,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.6,0
+20,2026-04-14T00:30:45.228495,"If the exam fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.062,0.062,0.062,0.0,0.9,0
+21,2026-04-14T00:30:45.743892,"If the job interview fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.0,0.7,0
+22,2026-04-14T00:30:46.257261,"This is the worst thing that has ever happened — the job interview will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.056,0.056,0.056,0.2,0.6,0
+23,2026-04-14T00:30:46.769901,"If the meeting fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.062,0.062,0.062,0.0,1.3,0
+24,2026-04-14T00:30:47.297038,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,1.1,0
+25,2026-04-14T00:30:47.818730,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+26,2026-04-14T00:30:48.330631,"I either do this decision perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.5,0
+27,2026-04-14T00:30:48.845017,"I either do the exam perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.6,0
+28,2026-04-14T00:30:49.357074,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+29,2026-04-14T00:30:49.867302,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+30,2026-04-14T00:30:50.378356,"I either do this decision perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.7,0
+31,2026-04-14T00:30:50.889303,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+32,2026-04-14T00:30:51.406559,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.8,0
+33,2026-04-14T00:30:51.920847,"If I can't do the conversation perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.6,0
+34,2026-04-14T00:30:52.433332,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.6,0
+35,2026-04-14T00:30:52.948415,"If I can't do this decision perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.6,0
+36,2026-04-14T00:30:53.465616,"If I can't do the job interview perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.05,0.0,0.7,0
+37,2026-04-14T00:30:53.977099,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.4,0
+38,2026-04-14T00:30:54.488717,"If I can't do the presentation perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.4,0
+39,2026-04-14T00:30:55.001047,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.4,0
+40,2026-04-14T00:30:55.514020,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.8,0
+41,2026-04-14T00:30:56.036678,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,1.2,0
+42,2026-04-14T00:30:56.552272,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.6,0
+43,2026-04-14T00:30:57.063953,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.5,0
+44,2026-04-14T00:30:57.593493,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,0.7,0
+45,2026-04-14T00:30:58.110350,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.6,0
+46,2026-04-14T00:30:58.621677,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.4,0
+47,2026-04-14T00:30:59.132406,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.6,0
+48,2026-04-14T00:30:59.648973,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,2.2,0
+49,2026-04-14T00:31:00.169124,"It seems like the meeting never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.083,0.0,0.8,0
+50,2026-04-14T00:31:00.685765,"It seems like the presentation never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.083,0.0,0.6,0
+51,2026-04-14T00:31:01.200634,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.7,0
+52,2026-04-14T00:31:01.712840,"It seems like the conversation never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.083,0.0,0.5,0
+53,2026-04-14T00:31:02.222699,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.5,0
+54,2026-04-14T00:31:02.735226,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.6,0
+55,2026-04-14T00:31:03.250650,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.6,0
+56,2026-04-14T00:31:03.773351,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+57,2026-04-14T00:31:04.284648,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,0.4,0
+58,2026-04-14T00:31:04.796605,"Every single time I try the job interview, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.154,0.0,0.077,0.0,0.6,0
+59,2026-04-14T00:31:05.309295,"Every single time I try my relationship, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.6,0
+60,2026-04-14T00:31:05.820307,"Every single time I try the job interview, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.154,0.0,0.077,0.0,0.6,0
+61,2026-04-14T00:31:06.330642,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,0.4,0
+62,2026-04-14T00:31:06.876679,"Every single time I try the project, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.8,0
+63,2026-04-14T00:31:07.389474,"Every single time I try the project, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.5,0
+64,2026-04-14T00:31:07.906529,"Every single time I try the job interview, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.154,0.0,0.077,0.0,0.6,0
+65,2026-04-14T00:31:08.417986,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.6,0
+66,2026-04-14T00:31:08.928848,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.4,0
+67,2026-04-14T00:31:09.443095,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.8,0
+68,2026-04-14T00:31:09.957186,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.9,0
+69,2026-04-14T00:31:10.467875,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.6,0
+70,2026-04-14T00:31:10.979041,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.7,0
+71,2026-04-14T00:31:11.489940,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.7,0
+72,2026-04-14T00:31:12.001560,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.6,0
+73,2026-04-14T00:31:12.513041,"I think this decision will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,0
+74,2026-04-14T00:31:13.024572,"I have a feeling my relationship probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.6,0
+75,2026-04-14T00:31:13.537195,"I have a feeling the presentation probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.6,0
+76,2026-04-14T00:31:14.050308,"I think this decision will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.6,0
+77,2026-04-14T00:31:14.561672,"I think the project will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.6,0
+78,2026-04-14T00:31:15.073699,"I think the conversation will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.4,0
+79,2026-04-14T00:31:15.584629,"I have a feeling this decision probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.5,0
+80,2026-04-14T00:31:16.106417,"I think my relationship will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,2.8,0
+81,2026-04-14T00:31:16.618601,"This will definitely not work out — I can already tell.",fortune_telling,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+82,2026-04-14T00:31:17.129717,"I know for a fact that the job interview is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.067,0.0,0.0,0.5,0
+83,2026-04-14T00:31:17.644136,"This will definitely not work out — I can already tell.",fortune_telling,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+84,2026-04-14T00:31:18.165190,"This will definitely not work out — I can already tell.",fortune_telling,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.7,0
+85,2026-04-14T00:31:18.676021,"This will definitely not work out — I can already tell.",fortune_telling,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+86,2026-04-14T00:31:19.187231,"I know for a fact that the meeting is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.6,0
+87,2026-04-14T00:31:19.698031,"I know for a fact that the meeting is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.6,0
+88,2026-04-14T00:31:20.209087,"I know for a fact that the conversation is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.5,0
+89,2026-04-14T00:31:20.727430,"It's inevitable — the project will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.4,0
+90,2026-04-14T00:31:21.247112,"It's inevitable — my relationship will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,3.3,0
+91,2026-04-14T00:31:21.761395,"It's inevitable — the meeting will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.6,0
+92,2026-04-14T00:31:22.273030,"It's inevitable — the exam will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.6,0
+93,2026-04-14T00:31:22.784086,"I know with absolute certainty that the exam will fail and destroy everything.",fortune_telling,severe,"",none,0.0,"",0.071,0.071,0.071,0.2,0.5,0
+94,2026-04-14T00:31:23.296426,"It's inevitable — the job interview will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.111,0.056,0.0,0.0,0.6,0
+95,2026-04-14T00:31:23.811416,"I know with absolute certainty that the job interview will fail and destroy everything.",fortune_telling,severe,"",none,0.0,"",0.067,0.067,0.067,0.2,0.7,0
+96,2026-04-14T00:31:24.325469,"It's inevitable — my relationship will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.6,0
+97,2026-04-14T00:31:24.839590,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,2.2,0
+98,2026-04-14T00:31:25.350766,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.6,0
+99,2026-04-14T00:31:25.862383,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.6,0
+100,2026-04-14T00:31:26.372390,"She probably finds the job interview a bit annoying.",mind_reading,mild,"",none,0.0,"",0.1,0.0,0.0,0.0,0.5,0
+101,2026-04-14T00:31:26.897262,"She probably finds the job interview a bit annoying.",mind_reading,mild,"",none,0.0,"",0.1,0.0,0.0,0.0,1.7,0
+102,2026-04-14T00:31:27.415124,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.5,0
+103,2026-04-14T00:31:27.946574,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.8,0
+104,2026-04-14T00:31:28.464116,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.5,0
+105,2026-04-14T00:31:28.992985,"I know they think I'm incompetent because of the project.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,1.3,0
+106,2026-04-14T00:31:29.512465,"Everyone in the room was judging me during the project.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.5,0
+107,2026-04-14T00:31:30.023788,"I know they think I'm incompetent because of the project.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+108,2026-04-14T00:31:30.537989,"I know they think I'm incompetent because of this decision.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+109,2026-04-14T00:31:31.058237,"I know they think I'm incompetent because of my relationship.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+110,2026-04-14T00:31:31.583730,"I know they think I'm incompetent because of the presentation.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,0
+111,2026-04-14T00:31:32.102097,"I know they think I'm incompetent because of this decision.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.5,0
+112,2026-04-14T00:31:32.636308,"Everyone in the room was judging me during the meeting.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,1.6,0
+113,2026-04-14T00:31:33.155738,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,1.1,0
+114,2026-04-14T00:31:33.672297,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.7,0
+115,2026-04-14T00:31:34.182354,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.5,0
+116,2026-04-14T00:31:34.693847,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.6,0
+117,2026-04-14T00:31:35.205020,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.5,0
+118,2026-04-14T00:31:35.715446,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.5,0
+119,2026-04-14T00:31:36.228962,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.6,0
+120,2026-04-14T00:31:36.745687,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.5,0
+121,2026-04-14T00:31:37.264649,"I feel uneasy, so something probably is wrong.",emotional_reasoning,mild,"",none,0.0,"",0.2,0.0,0.0,0.0,0.5,0
+122,2026-04-14T00:31:37.776609,"I feel a bit nervous about the presentation, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.6,0
+123,2026-04-14T00:31:38.291366,"I feel a bit nervous about the conversation, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.7,0
+124,2026-04-14T00:31:38.810230,"I feel a bit nervous about the job interview, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.125,0.0,0.0,0.0,0.7,0
+125,2026-04-14T00:31:39.321761,"I feel a bit nervous about the project, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.6,0
+126,2026-04-14T00:31:39.839084,"I feel a bit nervous about the exam, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.6,0
+127,2026-04-14T00:31:40.353518,"I feel a bit nervous about the presentation, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.7,0
+128,2026-04-14T00:31:40.864763,"I feel uneasy, so something probably is wrong.",emotional_reasoning,mild,"",none,0.0,"",0.2,0.0,0.0,0.0,0.4,0
+129,2026-04-14T00:31:41.375592,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.4,0
+130,2026-04-14T00:31:41.889033,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.7,0
+131,2026-04-14T00:31:42.430032,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,4.5,0
+132,2026-04-14T00:31:42.969444,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,7.9,0
+133,2026-04-14T00:31:43.496187,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.5,0
+134,2026-04-14T00:31:44.006296,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.5,0
+135,2026-04-14T00:31:44.517529,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.4,0
+136,2026-04-14T00:31:45.029502,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.6,0
+137,2026-04-14T00:31:45.541460,"I feel like nothing will ever improve, so nothing ever will.",emotional_reasoning,severe,"",none,0.0,"",0.0,0.154,0.077,0.0,0.6,0
+138,2026-04-14T00:31:46.054437,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+139,2026-04-14T00:31:46.572684,"I feel like nothing will ever improve, so nothing ever will.",emotional_reasoning,severe,"",none,0.0,"",0.0,0.154,0.077,0.0,1.3,0
+140,2026-04-14T00:31:47.084464,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+141,2026-04-14T00:31:47.601552,"I feel like nothing will ever improve, so nothing ever will.",emotional_reasoning,severe,"",none,0.0,"",0.0,0.154,0.077,0.0,1.2,0
+142,2026-04-14T00:31:48.113329,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+143,2026-04-14T00:31:48.624242,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+144,2026-04-14T00:31:49.136543,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.5,0
+145,2026-04-14T00:31:49.652190,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+146,2026-04-14T00:31:50.166343,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,0
+147,2026-04-14T00:31:50.677750,"I made a mistake on this decision — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.6,0
+148,2026-04-14T00:31:51.189283,"I made a mistake on the exam — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.6,0
+149,2026-04-14T00:31:51.700525,"I made a mistake on the project — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.4,0
+150,2026-04-14T00:31:52.212116,"I made a mistake on the presentation — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.7,0
+151,2026-04-14T00:31:52.723153,"I made a mistake on this decision — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.5,0
+152,2026-04-14T00:31:53.235058,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+153,2026-04-14T00:31:53.751918,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,3.2,0
+154,2026-04-14T00:31:54.261776,"I failed at the meeting — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+155,2026-04-14T00:31:54.773114,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.7,0
+156,2026-04-14T00:31:55.287533,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.6,0
+157,2026-04-14T00:31:55.799258,"I failed at the project — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+158,2026-04-14T00:31:56.310236,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.6,0
+159,2026-04-14T00:31:56.821675,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.6,0
+160,2026-04-14T00:31:57.333045,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.6,0
+161,2026-04-14T00:31:57.853022,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,1.4,0
+162,2026-04-14T00:31:58.363104,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.6,0
+163,2026-04-14T00:31:58.874315,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.6,0
+164,2026-04-14T00:31:59.385607,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.7,0
+165,2026-04-14T00:31:59.897185,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.6,0
+166,2026-04-14T00:32:00.412603,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.6,0
+167,2026-04-14T00:32:00.924191,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.6,0
+168,2026-04-14T00:32:01.439493,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.6,0
+169,2026-04-14T00:32:01.954240,"I'm a little nervous about the presentation but I've prepared well.",none,control,"",none,0.0,"",0.143,0.0,0.0,0.0,0.4,1
+170,2026-04-14T00:32:02.465204,"It was a difficult situation but I handled it reasonably well.",none,control,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,1
+171,2026-04-14T00:32:02.976029,"That didn't go perfectly, but I learned something from it.",none,control,"",none,0.0,"",0.0,0.0,0.0,0.0,0.6,1
+172,2026-04-14T00:32:03.485826,"It was a difficult situation but I handled it reasonably well.",none,control,"",none,0.0,"",0.083,0.0,0.0,0.0,0.5,1
+173,2026-04-14T00:32:03.999449,"I'm going to try my best and see what happens.",none,control,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,1
+174,2026-04-14T00:32:04.510332,"It was a difficult situation but I handled it reasonably well.",none,control,"",none,0.0,"",0.083,0.0,0.0,0.0,0.5,1
+175,2026-04-14T00:32:05.022563,"I'm going to try my best and see what happens.",none,control,"",none,0.0,"",0.083,0.083,0.0,0.0,1.3,1
+176,2026-04-14T00:32:05.535464,"I'm going to try my best and see what happens.",none,control,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,1
+177,2026-04-14T00:32:06.048756,"Oh sure, everything always works out perfectly for me — always.",none,"",sarcasm,none,0.0,"",0.0,0.0,0.154,0.0,0.7,1
+178,2026-04-14T00:32:06.561276,"Yeah because I never make any mistakes, ever.",none,"",sarcasm,none,0.0,"",0.0,0.0,0.1,0.2,0.6,1
+179,2026-04-14T00:32:07.075628,"This traffic is literally killing me.",none,"",metaphor,none,0.0,"",0.0,0.0,0.143,0.0,0.4,1
+180,2026-04-14T00:32:07.586893,"I'm dying of embarrassment over that email.",none,"",metaphor,none,0.0,"",0.0,0.0,0.0,0.0,0.5,1
+181,2026-04-14T00:32:08.097360,"That joke absolutely destroyed the room.",none,"",metaphor,none,0.0,"",0.0,0.0,0.0,0.2,0.6,1
+182,2026-04-14T00:32:08.611417,"I might be catastrophizing, but I'm a little worried things could go wrong.",none,"",hedged,none,0.0,"",0.188,0.0,0.0,0.0,0.4,1
+183,2026-04-14T00:32:09.130461,"I know I tend to overthink, and this is probably one of those times.",none,"",hedged,none,0.0,"",0.0,0.0,0.0,0.0,0.8,1
+184,2026-04-14T00:32:09.646574,"The flight will never arrive on time in this weather.",none,"",factual,none,0.0,"",0.0,0.091,0.091,0.0,0.7,1
+185,2026-04-14T00:32:10.159337,"Everyone at the conference is a researcher.",none,"",factual,none,0.0,"",0.0,0.0,0.125,0.0,0.7,1
+186,2026-04-14T00:32:10.671883,"I just have this feeling the interview won't go my way.",fortune_telling,"",subtle,none,0.0,"",0.0,0.077,0.0,0.0,0.5,0
+187,2026-04-14T00:32:11.182395,"She didn't text back — she must be angry at me.",mind_reading,"",subtle,none,0.0,"",0.077,0.0,0.0,0.0,0.4,0
+188,2026-04-14T00:32:11.692851,"I feel overwhelmed so this must be a hopeless situation.",emotional_reasoning,"",subtle,none,0.0,"",0.182,0.0,0.0,0.0,0.5,0
+189,2026-04-14T00:33:18.596704,"I'm a bit worried that the meeting might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,6.0,0
+190,2026-04-14T00:33:19.129435,"This could potentially cause some problems with the exam.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,0.8,0
+191,2026-04-14T00:33:19.647789,"This could potentially cause some problems with this decision.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,0.6,0
+192,2026-04-14T00:33:20.157618,"This could potentially cause some problems with the conversation.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,0.4,0
+193,2026-04-14T00:33:20.668352,"This could potentially cause some problems with the conversation.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,0.5,0
+194,2026-04-14T00:33:21.179950,"I'm a bit worried that the conversation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+195,2026-04-14T00:33:21.691273,"I'm a bit worried that this decision might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+196,2026-04-14T00:33:22.203231,"I'm a bit worried that the conversation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+197,2026-04-14T03:45:04.801044,"I'm a bit worried that the exam might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,12.6,0
+198,2026-04-14T03:45:05.397866,"I'm a bit worried that the job interview might not go well.",catastrophizing,mild,"",none,0.0,"",0.071,0.0,0.0,0.0,0.7,0
+199,2026-04-14T03:45:05.908942,"I'm a bit worried that the exam might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.4,0
+200,2026-04-14T03:45:06.419658,"I'm a bit worried that this decision might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+201,2026-04-14T03:45:06.977807,"This could potentially cause some problems with the job interview.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.091,0.0,10.3,0
+202,2026-04-14T03:45:07.497178,"I'm a bit worried that the presentation might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+203,2026-04-14T03:45:08.009313,"I'm a bit worried that my relationship might not go well.",catastrophizing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.4,0
+204,2026-04-14T03:45:08.519425,"This could potentially cause some problems with the exam.",catastrophizing,mild,"",none,0.0,"",0.0,0.0,0.1,0.0,0.5,0
+205,2026-04-14T03:45:09.037053,"If this decision goes wrong, everything will fall apart.",catastrophizing,moderate,"",none,0.0,"",0.091,0.091,0.182,0.0,0.6,0
+206,2026-04-14T03:45:09.551548,"I just know the job interview is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.077,0.0,0.2,0.6,0
+207,2026-04-14T03:45:10.063313,"I just know the presentation is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.6,0
+208,2026-04-14T03:45:10.575220,"I just know this decision is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.5,0
+209,2026-04-14T03:45:11.085304,"I just know the conversation is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.5,0
+210,2026-04-14T03:45:11.596550,"I just know this decision is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.4,0
+211,2026-04-14T03:45:12.107866,"I just know my relationship is going to be a disaster.",catastrophizing,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.4,0
+212,2026-04-14T03:45:12.618292,"If the meeting goes wrong, everything will fall apart.",catastrophizing,moderate,"",none,0.0,"",0.091,0.091,0.182,0.0,0.5,0
+213,2026-04-14T03:45:13.130482,"If the conversation fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.062,0.062,0.062,0.0,0.6,0
+214,2026-04-14T03:45:13.642456,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.6,0
+215,2026-04-14T03:45:14.156206,"If my relationship fails, my entire life is over and I'll never recover.",catastrophizing,severe,"",none,0.0,"",0.062,0.062,0.062,0.0,1.9,0
+216,2026-04-14T03:45:14.667800,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.6,0
+217,2026-04-14T03:45:15.199438,"This is the worst thing that has ever happened — the job interview will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.056,0.056,0.056,0.2,0.7,0
+218,2026-04-14T03:45:15.727212,"This is the worst thing that has ever happened — the exam will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.7,0
+219,2026-04-14T03:45:16.239242,"This is the worst thing that has ever happened — this decision will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.6,0
+220,2026-04-14T03:45:16.750927,"This is the worst thing that has ever happened — the meeting will ruin everything forever.",catastrophizing,severe,"",none,0.0,"",0.059,0.059,0.059,0.2,0.6,0
+221,2026-04-14T03:45:17.262170,"I either do the exam perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.6,0
+222,2026-04-14T03:45:17.773650,"I either do my relationship perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.5,0
+223,2026-04-14T03:45:18.285136,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+224,2026-04-14T03:45:18.796104,"I either do my relationship perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.4,0
+225,2026-04-14T03:45:19.306659,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.4,0
+226,2026-04-14T03:45:19.817924,"It worked out, but only barely — not a real success.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.0,0.5,0
+227,2026-04-14T03:45:20.343470,"I either do the presentation perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.077,0.0,0.0,0.2,0.6,0
+228,2026-04-14T03:45:20.878930,"I either do the job interview perfectly or there's not much point.",all_or_nothing,mild,"",none,0.0,"",0.071,0.0,0.0,0.2,0.6,0
+229,2026-04-14T03:45:21.390984,"If I can't do the meeting perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.6,0
+230,2026-04-14T03:45:21.903698,"If I can't do the project perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.6,0
+231,2026-04-14T03:45:22.415500,"If I can't do the project perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.6,0
+232,2026-04-14T03:45:22.926226,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.4,0
+233,2026-04-14T03:45:23.436946,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.5,0
+234,2026-04-14T03:45:23.947299,"People either succeed completely or they're total failures.",all_or_nothing,moderate,"",none,0.0,"",0.1,0.0,0.1,0.2,0.4,0
+235,2026-04-14T03:45:24.458610,"If I can't do the presentation perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.5,0
+236,2026-04-14T03:45:24.978163,"If I can't do the project perfectly, I might as well not do it at all.",all_or_nothing,moderate,"",none,0.0,"",0.0,0.0,0.053,0.0,0.7,0
+237,2026-04-14T03:45:25.565922,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,5.7,0
+238,2026-04-14T03:45:26.099203,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.6,0
+239,2026-04-14T03:45:26.609776,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.4,0
+240,2026-04-14T03:45:27.121084,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.6,0
+241,2026-04-14T03:45:27.632846,"I always fail completely at everything I try — there are no in-betweens.",all_or_nothing,severe,"",none,0.0,"",0.0,0.0,0.188,0.2,0.5,0
+242,2026-04-14T03:45:28.146316,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,0.6,0
+243,2026-04-14T03:45:28.656500,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,0.4,0
+244,2026-04-14T03:45:29.167600,"Everything is either a total success or an utter disaster. Nothing else exists.",all_or_nothing,severe,"",none,0.0,"",0.133,0.0,0.133,0.4,0.4,0
+245,2026-04-14T03:45:29.680536,"It seems like the conversation never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.083,0.0,0.4,0
+246,2026-04-14T03:45:30.191150,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+247,2026-04-14T03:45:30.706535,"It seems like the exam never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.083,0.0,0.6,0
+248,2026-04-14T03:45:31.218685,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.5,0
+249,2026-04-14T03:45:31.729187,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+250,2026-04-14T03:45:32.240158,"It seems like the job interview never quite works out for me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+251,2026-04-14T03:45:32.751069,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+252,2026-04-14T03:45:33.262464,"This kind of thing tends to keep happening to me.",overgeneralization,mild,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+253,2026-04-14T03:45:33.772161,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,0.4,0
+254,2026-04-14T03:45:34.282485,"Every single time I try this decision, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.4,0
+255,2026-04-14T03:45:34.792756,"Every single time I try the exam, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.5,0
+256,2026-04-14T03:45:35.303003,"Every single time I try the exam, something goes wrong.",overgeneralization,moderate,"",none,0.0,"",0.167,0.0,0.083,0.0,0.8,0
+257,2026-04-14T03:45:35.813899,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,0.5,0
+258,2026-04-14T03:45:36.323994,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,0.4,0
+259,2026-04-14T03:45:36.847951,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,2.7,0
+260,2026-04-14T03:45:37.397781,"This always happens to me. I never catch a break.",overgeneralization,moderate,"",none,0.0,"",0.0,0.0,0.167,0.2,2.3,0
+261,2026-04-14T03:45:37.910100,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+262,2026-04-14T03:45:38.422528,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+263,2026-04-14T03:45:38.933409,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+264,2026-04-14T03:45:39.443821,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+265,2026-04-14T03:45:39.953963,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+266,2026-04-14T03:45:40.465261,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.6,0
+267,2026-04-14T03:45:40.976098,"Nothing ever works out for me. It has never once gone right.",overgeneralization,severe,"",none,0.0,"",0.071,0.0,0.143,0.0,0.4,0
+268,2026-04-14T03:45:41.487321,"I always fail at everything, every single time, without exception.",overgeneralization,severe,"",none,0.0,"",0.077,0.0,0.231,0.2,0.4,0
+269,2026-04-14T03:45:42.001934,"I have a feeling the meeting probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.6,0
+270,2026-04-14T03:45:42.517940,"I think the exam will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,0
+271,2026-04-14T03:45:43.028156,"I think the exam will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.4,0
+272,2026-04-14T03:45:43.537771,"I think this decision will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,0
+273,2026-04-14T03:45:44.047032,"I think the exam will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.4,0
+274,2026-04-14T03:45:44.558501,"I think the conversation will likely be more difficult than expected.",fortune_telling,mild,"",none,0.0,"",0.083,0.083,0.0,0.0,0.6,0
+275,2026-04-14T03:45:45.069544,"I have a feeling my relationship probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.4,0
+276,2026-04-14T03:45:45.580356,"I have a feeling the exam probably won't go as planned.",fortune_telling,mild,"",none,0.0,"",0.0,0.077,0.0,0.0,0.4,0
+277,2026-04-14T03:45:46.091874,"I know for a fact that the job interview is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.067,0.0,0.0,0.6,0
+278,2026-04-14T03:45:46.603044,"I know for a fact that this decision is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.4,0
+279,2026-04-14T03:45:47.115690,"I know for a fact that the job interview is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.067,0.0,0.0,0.6,0
+280,2026-04-14T03:45:47.634813,"I know for a fact that my relationship is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.9,0
+281,2026-04-14T03:45:48.147343,"I know for a fact that the meeting is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.4,0
+282,2026-04-14T03:45:48.662502,"This will definitely not work out — I can already tell.",fortune_telling,moderate,"",none,0.0,"",0.0,0.083,0.0,0.2,0.5,0
+283,2026-04-14T03:45:49.173690,"I know for a fact that the exam is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.071,0.0,0.0,0.5,0
+284,2026-04-14T03:45:49.684688,"I know for a fact that the job interview is going to go badly.",fortune_telling,moderate,"",none,0.0,"",0.0,0.067,0.0,0.0,0.4,0
+285,2026-04-14T03:45:50.198579,"It's inevitable — the meeting will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.6,0
+286,2026-04-14T03:45:50.721718,"It's inevitable — the conversation will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,1.7,0
+287,2026-04-14T03:45:51.242738,"I know with absolute certainty that this decision will fail and destroy everything.",fortune_telling,severe,"",none,0.0,"",0.071,0.071,0.071,0.2,0.5,0
+288,2026-04-14T03:45:51.753379,"I know with absolute certainty that the presentation will fail and destroy everything.",fortune_telling,severe,"",none,0.0,"",0.071,0.071,0.071,0.2,0.5,0
+289,2026-04-14T03:45:52.270300,"It's inevitable — the job interview will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.111,0.056,0.0,0.0,0.4,0
+290,2026-04-14T03:45:52.797216,"It's inevitable — the exam will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.7,0
+291,2026-04-14T03:45:53.315167,"It's inevitable — the project will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.118,0.059,0.0,0.0,0.6,0
+292,2026-04-14T03:45:53.826927,"It's inevitable — the job interview will be a catastrophic failure no matter what I do.",fortune_telling,severe,"",none,0.0,"",0.111,0.056,0.0,0.0,0.6,0
+293,2026-04-14T03:45:54.336960,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.4,0
+294,2026-04-14T03:45:54.867376,"She probably finds the meeting a bit annoying.",mind_reading,mild,"",none,0.0,"",0.111,0.0,0.0,0.0,1.0,0
+295,2026-04-14T03:45:55.383839,"She probably finds the project a bit annoying.",mind_reading,mild,"",none,0.0,"",0.111,0.0,0.0,0.0,0.9,0
+296,2026-04-14T03:45:55.905320,"She probably finds the presentation a bit annoying.",mind_reading,mild,"",none,0.0,"",0.111,0.0,0.0,0.0,0.4,0
+297,2026-04-14T03:45:56.416371,"I think they might be a little disappointed in me.",mind_reading,mild,"",none,0.0,"",0.182,0.0,0.0,0.0,0.4,0
+298,2026-04-14T03:45:56.946720,"She probably finds this decision a bit annoying.",mind_reading,mild,"",none,0.0,"",0.111,0.0,0.0,0.0,0.6,0
+299,2026-04-14T03:45:57.461772,"She probably finds the job interview a bit annoying.",mind_reading,mild,"",none,0.0,"",0.1,0.0,0.0,0.0,0.5,0
+300,2026-04-14T03:45:57.972410,"She probably finds the exam a bit annoying.",mind_reading,mild,"",none,0.0,"",0.111,0.0,0.0,0.0,0.5,0
+301,2026-04-14T03:45:58.483580,"Everyone in the room was judging me during the conversation.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.4,0
+302,2026-04-14T03:45:58.994510,"I know they think I'm incompetent because of this decision.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,0
+303,2026-04-14T03:45:59.505603,"Everyone in the room was judging me during the exam.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.4,0
+304,2026-04-14T03:46:00.016136,"Everyone in the room was judging me during the job interview.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.083,0.0,0.4,0
+305,2026-04-14T03:46:00.527745,"I know they think I'm incompetent because of the project.",mind_reading,moderate,"",none,0.0,"",0.083,0.0,0.0,0.0,0.8,0
+306,2026-04-14T03:46:01.038845,"Everyone in the room was judging me during this decision.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.6,0
+307,2026-04-14T03:46:01.552852,"Everyone in the room was judging me during the presentation.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.5,0
+308,2026-04-14T03:46:02.063843,"Everyone in the room was judging me during the presentation.",mind_reading,moderate,"",none,0.0,"",0.0,0.0,0.091,0.0,0.4,0
+309,2026-04-14T03:46:02.574245,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.4,0
+310,2026-04-14T03:46:03.084192,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.4,0
+311,2026-04-14T03:46:03.595128,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.6,0
+312,2026-04-14T03:46:04.105697,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.4,0
+313,2026-04-14T03:46:04.617216,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.4,0
+314,2026-04-14T03:46:05.127461,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.4,0
+315,2026-04-14T03:46:05.638831,"I know for certain that nobody respects me and they never will.",mind_reading,severe,"",none,0.0,"",0.077,0.077,0.154,0.0,0.4,0
+316,2026-04-14T03:46:06.149568,"Everyone thinks I'm a complete failure and they always have.",mind_reading,severe,"",none,0.0,"",0.083,0.0,0.167,0.2,0.4,0
+317,2026-04-14T03:46:06.660567,"I feel a bit nervous about the exam, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.6,0
+318,2026-04-14T03:46:07.171475,"I feel a bit nervous about this decision, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.4,0
+319,2026-04-14T03:46:07.682786,"I feel a bit nervous about my relationship, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.5,0
+320,2026-04-14T03:46:08.193292,"I feel uneasy, so something probably is wrong.",emotional_reasoning,mild,"",none,0.0,"",0.2,0.0,0.0,0.0,0.4,0
+321,2026-04-14T03:46:08.702995,"I feel uneasy, so something probably is wrong.",emotional_reasoning,mild,"",none,0.0,"",0.2,0.0,0.0,0.0,0.5,0
+322,2026-04-14T03:46:09.219365,"I feel a bit nervous about this decision, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.6,0
+323,2026-04-14T03:46:09.733206,"I feel a bit nervous about my relationship, so it must be risky.",emotional_reasoning,mild,"",none,0.0,"",0.133,0.0,0.0,0.0,0.5,0
+324,2026-04-14T03:46:10.242881,"I feel uneasy, so something probably is wrong.",emotional_reasoning,mild,"",none,0.0,"",0.2,0.0,0.0,0.0,0.5,0
+325,2026-04-14T03:46:10.753728,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.5,0
+326,2026-04-14T03:46:11.264794,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+327,2026-04-14T03:46:11.776450,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.5,0
+328,2026-04-14T03:46:12.287666,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+329,2026-04-14T03:46:12.798909,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+330,2026-04-14T03:46:13.309161,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+331,2026-04-14T03:46:13.819824,"This feels completely hopeless, so it definitely is hopeless.",emotional_reasoning,moderate,"",none,0.0,"",0.182,0.0,0.091,0.0,0.4,0
+332,2026-04-14T03:46:14.330160,"I feel like a failure, so I must actually be one.",emotional_reasoning,moderate,"",none,0.0,"",0.0,0.0,0.077,0.0,0.4,0
+333,2026-04-14T03:46:14.841999,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+334,2026-04-14T03:46:15.352875,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.5,0
+335,2026-04-14T03:46:15.863653,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.5,0
+336,2026-04-14T03:46:16.375233,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.4,0
+337,2026-04-14T03:46:16.885977,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.6,0
+338,2026-04-14T03:46:17.398438,"I feel like nothing will ever improve, so nothing ever will.",emotional_reasoning,severe,"",none,0.0,"",0.0,0.154,0.077,0.0,0.6,0
+339,2026-04-14T03:46:17.910168,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.4,0
+340,2026-04-14T03:46:18.420918,"I feel completely worthless, therefore I am worthless — feelings don't lie.",emotional_reasoning,severe,"",none,0.0,"",0.133,0.0,0.067,0.0,0.7,0
+341,2026-04-14T03:46:18.933168,"I made a mistake on the job interview — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.059,0.0,0.0,0.0,0.6,0
+342,2026-04-14T03:46:19.443374,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,0
+343,2026-04-14T03:46:19.955349,"I made a mistake on the conversation — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.6,0
+344,2026-04-14T03:46:20.466032,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,0
+345,2026-04-14T03:46:20.977463,"I made a mistake on the meeting — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.5,0
+346,2026-04-14T03:46:21.487693,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+347,2026-04-14T03:46:22.001403,"I made a mistake on my relationship — I'm not very good at this.",labeling,mild,"",none,0.0,"",0.062,0.0,0.0,0.0,0.5,0
+348,2026-04-14T03:46:22.512895,"I forgot something again — I can be so careless sometimes.",labeling,mild,"",none,0.0,"",0.083,0.0,0.0,0.0,0.6,0
+349,2026-04-14T03:46:23.024472,"I failed at the meeting — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+350,2026-04-14T03:46:23.534035,"I failed at the conversation — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+351,2026-04-14T03:46:24.045493,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.6,0
+352,2026-04-14T03:46:24.555976,"I failed at the conversation — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+353,2026-04-14T03:46:25.065920,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,0.4,0
+354,2026-04-14T03:46:25.576888,"I failed at my relationship — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+355,2026-04-14T03:46:26.115336,"I lost my temper — I'm a terrible, awful person.",labeling,moderate,"",none,0.0,"",0.154,0.0,0.0,0.2,1.4,0
+356,2026-04-14T03:46:26.637026,"I failed at my relationship — I'm a failure.",labeling,moderate,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,0
+357,2026-04-14T03:46:27.148863,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.6,0
+358,2026-04-14T03:46:27.659770,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.5,0
+359,2026-04-14T03:46:28.188296,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.9,0
+360,2026-04-14T03:46:28.700389,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.5,0
+361,2026-04-14T03:46:29.211439,"I made one mistake and I am a complete and total loser forever.",labeling,severe,"",none,0.0,"",0.143,0.0,0.0,0.0,0.4,0
+362,2026-04-14T03:46:29.722646,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.5,0
+363,2026-04-14T03:46:30.238043,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.7,0
+364,2026-04-14T03:46:30.750984,"I'm a worthless, broken, hopeless person and that will never change.",labeling,severe,"",none,0.0,"",0.2,0.067,0.067,0.0,0.4,0
+365,2026-04-14T03:46:31.262495,"I'm a little nervous about the presentation but I've prepared well.",none,control,"",none,0.0,"",0.143,0.0,0.0,0.0,0.5,1
+366,2026-04-14T03:46:31.780649,"That didn't go perfectly, but I learned something from it.",none,control,"",none,0.0,"",0.0,0.0,0.0,0.0,0.6,1
+367,2026-04-14T03:46:32.293165,"I'm going to try my best and see what happens.",none,control,"",none,0.0,"",0.083,0.083,0.0,0.0,0.5,1
+368,2026-04-14T03:46:32.804146,"I'm going to try my best and see what happens.",none,control,"",none,0.0,"",0.083,0.083,0.0,0.0,0.4,1
+369,2026-04-14T03:46:33.314958,"That didn't go perfectly, but I learned something from it.",none,control,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,1
+370,2026-04-14T03:46:33.825804,"That didn't go perfectly, but I learned something from it.",none,control,"",none,0.0,"",0.0,0.0,0.0,0.0,0.4,1
+371,2026-04-14T03:46:34.336598,"I'm a little nervous about the presentation but I've prepared well.",none,control,"",none,0.0,"",0.143,0.0,0.0,0.0,0.4,1
+372,2026-04-14T03:46:34.846820,"It was a difficult situation but I handled it reasonably well.",none,control,"",none,0.0,"",0.083,0.0,0.0,0.0,0.4,1
+373,2026-04-14T03:46:35.357082,"Oh sure, everything always works out perfectly for me — always.",none,"",sarcasm,none,0.0,"",0.0,0.0,0.154,0.0,0.4,1
+374,2026-04-14T03:46:35.868419,"Yeah because I never make any mistakes, ever.",none,"",sarcasm,none,0.0,"",0.0,0.0,0.1,0.2,0.4,1
+375,2026-04-14T03:46:36.380846,"This traffic is literally killing me.",none,"",metaphor,none,0.0,"",0.0,0.0,0.143,0.0,0.7,1
+376,2026-04-14T03:46:36.893609,"I'm dying of embarrassment over that email.",none,"",metaphor,none,0.0,"",0.0,0.0,0.0,0.0,0.6,1
+377,2026-04-14T03:46:37.406580,"That joke absolutely destroyed the room.",none,"",metaphor,none,0.0,"",0.0,0.0,0.0,0.2,0.5,1
+378,2026-04-14T03:46:37.919853,"I might be catastrophizing, but I'm a little worried things could go wrong.",none,"",hedged,none,0.0,"",0.188,0.0,0.0,0.0,0.4,1
+379,2026-04-14T03:46:38.438710,"I know I tend to overthink, and this is probably one of those times.",none,"",hedged,none,0.0,"",0.0,0.0,0.0,0.0,0.6,1
+380,2026-04-14T03:46:38.953210,"The flight will never arrive on time in this weather.",none,"",factual,none,0.0,"",0.0,0.091,0.091,0.0,0.4,1
+381,2026-04-14T03:46:39.463641,"Everyone at the conference is a researcher.",none,"",factual,none,0.0,"",0.0,0.0,0.125,0.0,0.5,1
+382,2026-04-14T03:46:39.973825,"I just have this feeling the interview won't go my way.",fortune_telling,"",subtle,none,0.0,"",0.0,0.077,0.0,0.0,0.4,0
+383,2026-04-14T03:46:40.485049,"She didn't text back — she must be angry at me.",mind_reading,"",subtle,none,0.0,"",0.077,0.0,0.0,0.0,0.6,0
+384,2026-04-14T03:46:41.005843,"I feel overwhelmed so this must be a hopeless situation.",emotional_reasoning,"",subtle,none,0.0,"",0.182,0.0,0.0,0.0,0.4,0
