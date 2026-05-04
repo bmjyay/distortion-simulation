@@ -85,8 +85,8 @@ To switch to a more capable model, change the `model` field in `classifier/llm.p
 ### Prerequisites
 - Python 3.12+
 - A GitHub Codespace, or any Linux/Mac environment
-- An Anthropic API key (get one at [console.anthropic.com](https://console.anthropic.com))
-
+- An Anthropic API key
+- 
 ### 1. Clone the repository
 
 ```bash
