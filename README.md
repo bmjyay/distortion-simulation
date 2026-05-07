@@ -7,31 +7,7 @@ A computational simulation for evaluating cognitive distortion classification in
 The simulation generates utterances via Beck's cognitive distortion categories at multiple severity levels (mild, moderate, severe), runs each utterance through a classification pipeline, logs results to a SQLite database, and produces a full evaluation report. No human participants are required — the simulation is the empirical study.
 
 ## Project structure
-
-```
-distortion-simulation/
-│
-├── simulation/
-│   ├── __init__.py
-│   ├── generator.py        #  generates the utterances from templates
-│   ├── adversarial.py      # (adversarial) or edge test cases designed to break the classifier
-│   ├── runner.py           # main simulation that runs utterances through pipeline
-│   ├── analysis.py         # computes metrics, prints report, generates calibration plot
-│   ├── report.py           # generates HTML report viewable in browser
-│   └── results.db          # sql database
-│
-├── features/
-│   ├── __init__.py
-│   └── extractor.py        # extracts 4 linguistic features per utterance using spaCy
-│
-├── classifier/
-│   ├── __init__.py
-│   ├── prompt.py           #  system prompt for the LLM classifier that is grounded in Beck's logic 
-│   └── llm.py              # calls LLM API +  JSON classification output
-│
-└── README.md
-```
-## FILES: 
+## FILES:
 
 ### `simulation/generator.py`
 Defines a template library of utterances for each Beck distortion category at mild, moderate, and severe severity levels. Uses slot-filling (`{V}` = situation, `{X}` = subject) with randomized vocabulary to generate many variants. The `generate_corpus(n_per_cell)` function returns a list of labeled utterance dicts. Increase `n_per_cell` to scale up the corpus size.
@@ -51,34 +27,22 @@ A hand-crafted set of utterances designed to probe classifier failure modes. Org
 
 ### `features/extractor.py`
 
-| Feature | Description | Associated Distortions |
-|---|---|---|
-| `adj_density` | Ratio of adjective tokens to total tokens | Catastrophizing, emotional reasoning |
-| `future_ratio` | Proportion of future-tense verb constructions | Fortune-telling, catastrophizing |
-| `abs_freq` | Absolutist quantifier frequency (always, never, everyone, nothing) | All-or-nothing thinking, overgeneralization |
-| `cue_score` | Pattern match against Beck-derived distortion templates | Mind-reading, labeling, jumping to conclusions |
-
 ### `classifier/prompt.py`
 
 ### `classifier/llm.py`
 
 ## Tech stack
 
-| Tool | Version | Purpose |
-|---|---|---|
-| Python | 3.12 | Primary language |
-| [spaCy](https://spacy.io) | ≥3.7 | POS tagging and dependency parsing for feature extraction |
-| [anthropic](https://pypi.org/project/anthropic/) | ≥0.94 | API client for LLM classification |
-| [pandas](https://pandas.pydata.org) | ≥2.0 | Data loading and manipulation for analysis |
-| [scikit-learn](https://scikit-learn.org) | ≥1.3 | Classification metrics (accuracy, precision, recall, F1) |
-| [matplotlib](https://matplotlib.org) | ≥3.7 | Calibration reliability diagram |
-| [numpy](https://numpy.org) | ≥1.26 | Numerical operations for calibration binning |
-| SQLite3 | stdlib | Logging all classification events, features, and results |
-| re | stdlib | Regex-based lexicon matching and distortion cue patterns |
-| json | stdlib | Parsing structured LLM JSON output |
-
-**LLM used:** set in `classifier/llm.py` (fast, low cost, suitable for simulation scale)
-To switch to a more capable model, change the `model` field in `classifier/llm.py`.
+* Python 3.12
+* [spaCy](https://spacy.io)
+* [anthropic](https://pypi.org/project/anthropic/)| API client for LLM classification
+* [pandas](https://pandas.pydata.org) Data loading and manipulation for analysis 
+* [scikit-learn](https://scikit-learn.org) Classification metrics (accuracy, precision, recall, F1) 
+* [matplotlib](https://matplotlib.org) Calibration reliability diagram
+* [numpy](https://numpy.org) Numerical operations for calibration binning 
+* SQLite3 stdlib Logging all classification events, features, and results 
+* re stdlib Regex-based lexicon matching and distortion cue patterns 
+* json Parsing structured LLM JSON output
 
 ## Environment setup
 
@@ -158,7 +122,6 @@ python3 -m simulation.analysis
 python3 simulation/report.py
 ```
 
-
 ### Step 4 — Export to CSV (optional)
 
 ```bash
@@ -173,7 +136,6 @@ sqlite3 -header -csv simulation/results.db \
 **PerCategory accuracy**
 **Adversarial results** 
 **Calibration** 
-
 **Latency**
 
 ## References
